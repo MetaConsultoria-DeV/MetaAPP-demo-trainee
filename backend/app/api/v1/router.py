@@ -11,6 +11,8 @@ from app.api.v1.endpoints import (
     forms,
     portfolio,
     tv_meta,
+    posts,
+    stickers
 )
 
 api_router = APIRouter()
@@ -26,3 +28,5 @@ api_router.include_router(dashboard.router,        prefix="/dashboard",       ta
 api_router.include_router(forms.router,            prefix="/formularios",     tags=["Formulários Dinâmicos"])
 api_router.include_router(portfolio.router,        prefix="/portfolio",       tags=["Portfólio de Serviços"])
 api_router.include_router(tv_meta.router,          prefix="/tv-meta",         tags=["TV Meta"])
+api_router.include_router(posts.router,            prefix="/posts",           tags=["Meta Post"])
+api_router.include_router(stickers.router,        prefix="/stickers",       tags=["Figurinhas pessoais"])
